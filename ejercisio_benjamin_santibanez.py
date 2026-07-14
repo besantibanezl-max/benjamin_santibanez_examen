@@ -78,6 +78,7 @@ def eliminar_producto(codigo):
     return False
 
 
+
 def validar_codigo(codigo):
     if codigo.strip() == "":
         return False
